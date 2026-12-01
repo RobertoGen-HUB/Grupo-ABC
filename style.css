@@ -4,4 +4,12 @@ html {
     background-color: gray;
   }
   
-  
+  h3{
+    color: green;
+  }
+  .h3_clase{
+    color:blue;
+  }
+#h3_id{
+  color:red;
+}
